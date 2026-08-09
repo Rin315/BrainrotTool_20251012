@@ -246,6 +246,7 @@ const images = [
     { id: 'spageti', src: './img/spageti.png', name: 'スパゲティトイレ', value: 40000, rarity: 'Secret' },
     { id: 'lostinpan', src: './img/lostinpan.JPG', name: 'ロスチンパンジー二(合成限定)', value: 41000, rarity: 'Secret' },
     { id: 'royals', src: './img/royals.png', name: 'チンパンジー夫婦', value: 42000, rarity: 'Secret-' },
+    { id: 'kaizokukuruma', src: './img/kaizokukuruma.png', name: '海賊の車', value: 43000, rarity: 'Secret' },
     { id: 'hebihune', src: './img/hebihune.png', name: 'へび船', value: 42000, rarity: 'Secret' },
     { id: 'cabritos', src: './img/cabritos.png', name: 'ヤギ2人(合成限定)', value: 45000, rarity: 'Secret' },//ヤギ2人
     { id: 'corngozira', src: './img/corngozira.JPG', name: 'コーンゴジラ(合成限定)', value: 46000, rarity: 'Secret' },
