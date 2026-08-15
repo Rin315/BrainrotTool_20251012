@@ -260,6 +260,15 @@ const images = [
     { id: 'gorgon', src: './img/gorgon.png', name: 'ゴジラ(合成限定)', value: 57000, rarity: 'Secret' },
     { id: 'croissa', src: './img/croissa.png', name: 'クロワッサン', value: 65000, rarity: 'Secret' },
 
+    // Eternal (Used in rules.js)
+    { id: 'humberger', src: './img/humberger.JPG', name: 'ハンバーガーポテト（合成限定）', value: 80000, rarity: 'Eternal' },
+    { id: 'pinkkuma', src: './img/pinkkuma.png', name: 'ピンククマ', value: 85000, rarity: 'Eternal' },
+    { id: 'tiramis', src: './img/tiramis.png', name: '潜水艦', value: 90000, rarity: 'Eternal' },
+    { id: 'tralaledon', src: './img/tralaledon.JPG', name: 'トララレドン（合成限定）', value: 95000, rarity: 'Eternal' },
+    { id: 'track', src: './img/track.png', name: 'トラック', value: 100000, rarity: 'Eternal' },
+    { id: 'shipship', src: './img/shipship.png', name: 'シップシップサフー（合成限定）', value: 103000, rarity: 'Eternal' },
+    { id: 'lasuper', src: './img/lasuper.JPG', name: 'ラスペリオー（合成限定）', value: 180000, rarity: 'Eternal' },
+
     /*
         { id: 'yule', src: './img/yule.png', name: 'ツリートナカイ(クリスマス合成限定)', value: 27000, rarity: 'Secret-' },
         
@@ -286,24 +295,17 @@ const images = [
         // Eternal
         { id: 'butasensya', src: './img/butasensya.png', name: '豚戦車', value: 71000, rarity: 'Eternal' },
         { id: 'kumo', src: './img/kumo.png', name: 'クモ', value: 75000, rarity: 'Eternal' },
-        { id: 'humberger', src: './img/humberger.JPG', name: 'ハンバーガーポテト（合成限定）', value: 80000, rarity: 'Eternal' },
         { id: 'kanransya', src: './img/kanransya.png', name: '背中観覧車', value: 80000, rarity: 'Eternal' },
         { id: 'messi', src: './img/messi.JPG', name: 'メッシ(BallRot限定)', value: 81000, rarity: 'Eternal-' },
         { id: 'lonaudo', src: './img/lonaudo.JPG', name: 'クリロナ(BallRot限定)', value: 81000, rarity: 'Eternal-' },
-        { id: 'pinkkuma', src: './img/pinkkuma.png', name: 'ピンククマ', value: 85000, rarity: 'Eternal' },
         { id: 'syoberuka', src: './img/syoberuka.png', name: 'ショベルカー', value: 87000, rarity: 'Eternal' },
-        { id: 'tiramis', src: './img/tiramis.png', name: '潜水艦', value: 90000, rarity: 'Eternal' },
         { id: 'kirinbas', src: './img/kirinbas.png', name: 'キリンバス', value: 93000, rarity: 'Eternal' },
-        { id: 'tralaledon', src: './img/tralaledon.JPG', name: 'トララレドン（合成限定）', value: 95000, rarity: 'Eternal' },
-        { id: 'track', src: './img/track.png', name: 'トラック', value: 100000, rarity: 'Eternal' },
-        { id: 'shipship', src: './img/shipship.png', name: 'シップシップサフー（合成限定）', value: 103000, rarity: 'Eternal' },
         { id: 'bazrait', src: './img/bazrait.png', name: 'フィッシー二ロボ', value: 105000, rarity: 'Eternal' },
         { id: 'kanigacha', src: './img/kanigacha.png', name: 'かにガチャガチャ', value: 108000, rarity: 'Eternal' },
         { id: 'loskumo', src: './img/loskumo.png', name: 'ロスクモ（合成限定）', value: 110000, rarity: 'Eternal' },
         { id: 'taihou', src: './img/taihou.png', name: '大砲', value: 115000, rarity: 'Eternal' },
         { id: 'me', src: './img/me.png', name: '目いっぱい', value: 120000, rarity: 'Eternal' },
         { id: 'kusariuma', src: './img/kusariuma.png', name: 'クサリうま', value: 130000, rarity: 'Eternal' },
-        { id: 'lasuper', src: './img/lasuper.JPG', name: 'ラスペリオー（合成限定）', value: 180000, rarity: 'Eternal' },
         { id: 'taihou3', src: './img/taihou3.png', name: '大砲ケルベロス', value: 200000, rarity: 'Eternal' },
         { id: 'toire', src: './img/SkibidiToilet.png', name: 'スケビティートイレ', value: 350000, rarity: 'Eternal' },
          */
