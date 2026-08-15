@@ -316,6 +316,8 @@ if (indexFilterBtn && filterPopupOverlay) {
     // ポップアップ開く前に現在の状態をトグルに反映
     const ftEvent = document.getElementById('ft-event');
     if (ftEvent) ftEvent.checked = filterState.eventLimited;
+    const ftEternal = document.getElementById('ft-eternal');
+    if (ftEternal) ftEternal.checked = filterState.eternal;
     filterPopupOverlay.classList.add('active');
   };
 
@@ -329,7 +331,8 @@ if (indexFilterBtn && filterPopupOverlay) {
       // 残っているトグルのみ読み取り、削除されたものはデフォルト値を維持
       filterState.brainGot = true;
       filterState.secret = true;
-      filterState.eternal = false;
+      const ftEternal = document.getElementById('ft-eternal');
+      filterState.eternal = ftEternal ? ftEternal.checked : false;
       filterState.luckyrot = true;
       filterState.gousei = true;
       const ftEvent = document.getElementById('ft-event');

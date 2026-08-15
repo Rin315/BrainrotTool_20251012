@@ -257,10 +257,8 @@ const images = [
 
 
 
-    { id: 'gorgon', src: './img/gorgon.png', name: 'ゴジラ(合成限定)', value: 57000, rarity: 'Secret' },
-    { id: 'croissa', src: './img/croissa.png', name: 'クロワッサン', value: 65000, rarity: 'Secret' },
-
-    // Eternal (Used in rules.js)
+    { id: 'gorgon', src: './img/gorgon.png', name: 'ゴジラ(合成限定)', value: 57000, rarity: 'Eternal' },
+    { id: 'croissa', src: './img/croissa.png', name: 'クロワッサン', value: 65000, rarity: 'Eternal' },
     { id: 'humberger', src: './img/humberger.JPG', name: 'ハンバーガーポテト（合成限定）', value: 80000, rarity: 'Eternal' },
     { id: 'pinkkuma', src: './img/pinkkuma.png', name: 'ピンククマ', value: 85000, rarity: 'Eternal' },
     { id: 'tiramis', src: './img/tiramis.png', name: '潜水艦', value: 90000, rarity: 'Eternal' },
