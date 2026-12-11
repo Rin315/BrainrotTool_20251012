@@ -137,7 +137,7 @@ const images = [
     { id: 'peely', src: './img/peely.png', name: 'ピーリー', value: 500, rarity: 'Secret' },
     { id: 'pakrah', src: './img/pakrah.png', name: 'えんぴつ', value: 500, rarity: 'Secret' },
     { id: 'losjob', src: './img/losjob.png', name: 'ロスジョブ', value: 700, rarity: 'Secret' },
-    { id: 'Babel', src: './img/Babel.png', name: 'アンパリーバベル', value: 750, rarity: 'Secret' },
+    { id: 'Babel', src: './img/babel.png', name: 'アンパリーバベル', value: 750, rarity: 'Secret' },
     { id: 'orcalero', src: './img/orcalero.png', name: 'オルカ', value: 1000, rarity: 'Secret' },
     { id: '14', src: './img/14.png', name: '14', value: 1400, rarity: 'Secret-' },
     { id: 'frog', src: './img/frog.png', name: 'カエル', value: 1500, rarity: 'Secret' },
@@ -189,7 +189,7 @@ const images = [
     { id: 'nomychari', src: './img/nomychari.png', name: 'ノーマイチャリ(合成限定)', value: 13500, rarity: 'Secret' },
     { id: 'reng', src: './img/reng.png', name: 'バギー', value: 13500, rarity: 'Secret' },
     { id: 'cookipad', src: './img/cookipad.png', name: 'クッキーパット', value: 14000, rarity: 'Secret-' },
-    { id: 'WorL', src: './img/WorL.png', name: 'WorL', value: 14000, rarity: 'Secret' },
+    { id: 'WorL', src: './img/worl.png', name: 'WorL', value: 14000, rarity: 'Secret' },
     { id: 'cloverchari', src: './img/cloverchari.jpg', name: 'クローバーチャリ', value: 14500, rarity: 'Secret' },
     { id: 'honeisu', src: './img/honeisu.png', name: '骨椅子', value: 14500, rarity: 'Secret' },
     { id: 'pad', src: './img/pad.png', name: 'ケパット', value: 15000, rarity: 'Secret' },
@@ -258,28 +258,28 @@ const images = [
     { id: 'kujaku', src: './img/kujaku.png', name: 'クジャク', value: 53000, rarity: 'Eternal' },
     { id: 'yule', src: './img/yule.png', name: 'ツリートナカイ(クリスマス合成限定)', value: 54000, rarity: 'Eternal-' },
     { id: 'tutasika', src: './img/tutasika.JPG', name: '鹿(ForestRot限定)', value: 55000, rarity: 'Eternal-' },
-    { id: 'n_vulturinoskeletono', src: './img/noimage.svg', name: 'Vulturino Skeletono', value: 55000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_vulturinoskeletono', src: './img/n_vulturinoskeletono.png', name: 'Vulturino Skeletono', value: 55000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'gorgon', src: './img/gorgon.png', name: 'ゴジラ(合成限定)', value: 57000, rarity: 'Eternal' },
     { id: 'n_necromano', src: './img/noimage.svg', name: 'Necromano', value: 59000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'lacrazy', src: './img/lacrazy.png', name: 'ラクレイジー', value: 60000, rarity: 'Eternal' },
-    { id: 'n_dindonigongoni', src: './img/noimage.svg', name: 'Din Doni Gongoni', value: 60000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_dindonigongoni', src: './img/n_dindonigongoni.png', name: 'Din Doni Gongoni', value: 60000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_kitsunaura', src: './img/noimage.svg', name: 'Kitsunaura', value: 61000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_mundialocampiono', src: './img/noimage.svg', name: 'Mundialo Campiono', value: 62000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_pavoloco', src: './img/noimage.svg', name: 'Pavoloco', value: 62000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_elcrunchador', src: './img/noimage.svg', name: 'El Crunchador', value: 63000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_elcrunchador', src: './img/n_elcrunchador.png', name: 'El Crunchador', value: 63000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'croissa', src: './img/croissa.png', name: 'クロワッサン', value: 65000, rarity: 'Eternal' },
-    { id: 'gigalitraktos', src: './img/noimage.svg', name: 'Gigalitraktos Spidorobos', value: 66000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'gigalitraktos', src: './img/gigalitraktos.png', name: 'Gigalitraktos Spidorobos', value: 66000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'humberger', src: './img/humberger.JPG', name: 'ハンバーガーポテト（合成限定）', value: 70000, rarity: 'Eternal' },
     { id: 'n_galaxioastro', src: './img/noimage.svg', name: 'Galaxio Astro', value: 71000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_gattinoemortosso', src: './img/noimage.svg', name: 'Gattino e Mortosso', value: 72000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_arcangelomantisio', src: './img/noimage.svg', name: 'Arcangelo Mantisio', value: 73000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_salsicinofuriosino', src: './img/noimage.svg', name: 'Salsicino Furiosino', value: 75000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_arcangelomantisio', src: './img/n_arcangelomantisio.png', name: 'Arcangelo Mantisio', value: 73000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_salsicinofuriosino', src: './img/n_salsicinofuriosino.png', name: 'Salsicino Furiosino', value: 75000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'tiramis', src: './img/tiramis.png', name: '潜水艦', value: 77000, rarity: 'Eternal' },
     { id: 'n_turbinosupremo', src: './img/noimage.svg', name: 'Turbino Supremo', value: 78000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'track', src: './img/track.png', name: 'トラック', value: 80000, rarity: 'Eternal' },
     { id: 'messi', src: './img/messi.JPG', name: 'メッシ(BallRot限定)', value: 81000, rarity: 'Eternal-' },
     { id: 'lonaudo', src: './img/lonaudo.JPG', name: 'クリロナ(BallRot限定)', value: 81000, rarity: 'Eternal-' },
-    { id: 'n_celestotortello', src: './img/noimage.svg', name: 'Celesto Tortello', value: 83000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_celestotortello', src: './img/n_celestotortello.png', name: 'Celesto Tortello', value: 83000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'santani', src: './img/santani.png', name: 'サンタツリー(クリスマス合成限定)', value: 84000, rarity: 'Eternal-' },
     { id: 'pinkkuma', src: './img/pinkkuma.png', name: 'ピンククマ', value: 85000, rarity: 'Eternal' },
     { id: 'kanigacha', src: './img/kanigacha.png', name: 'かにガチャガチャ', value: 85000, rarity: 'Eternal' },
@@ -287,7 +287,7 @@ const images = [
     { id: 'syoberuka', src: './img/syoberuka.png', name: 'ショベルカー', value: 87000, rarity: 'Eternal' },
     { id: 'bazrait', src: './img/bazrait.png', name: 'フィッシー二ロボ', value: 90000, rarity: 'Eternal' },
     { id: 'tralaledon', src: './img/tralaledon.JPG', name: 'トララレドン（合成限定）', value: 91000, rarity: 'Eternal' },
-    { id: 'n_buzzbuzziniguardini', src: './img/noimage.svg', name: 'Buzz Buzzini Guardini', value: 93000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_buzzbuzziniguardini', src: './img/n_buzzbuzziniguardini.png', name: 'Buzz Buzzini Guardini', value: 93000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'kanransya', src: './img/kanransya.png', name: '背中観覧車', value: 95000, rarity: 'Eternal' },
     { id: 'n_kangopuncho', src: './img/noimage.svg', name: 'Kango Puncho', value: 97000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'lostractoritos', src: './img/noimage.svg', name: 'Los Tractoritos', value: 98000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
@@ -295,35 +295,35 @@ const images = [
     { id: 'choconedragon', src: './img/choconedragon.png', name: 'ラブドラゴン', value: 101000, rarity: 'Eternal-' },
     { id: 'n_skullantula', src: './img/noimage.svg', name: 'Skullantula', value: 102000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'shipship', src: './img/shipship.png', name: 'シップシップサフー（合成限定）', value: 103000, rarity: 'Eternal' },
-    { id: 'n_ladypegasina', src: './img/noimage.svg', name: 'Lady Pegasina', value: 105000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_ladypegasina', src: './img/n_ladypegasina.png', name: 'Lady Pegasina', value: 105000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_webocrow', src: './img/noimage.svg', name: 'Web O Crow', value: 108000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_fuminogearzino', src: './img/noimage.svg', name: 'Fumino Gearzino', value: 110000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_fuminogearzino', src: './img/n_fuminogearzino.png', name: 'Fumino Gearzino', value: 110000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'kirinbas', src: './img/kirinbas.png', name: 'キリンバス', value: 115000, rarity: 'Eternal' },
     { id: 'n_elgrimreapero', src: './img/noimage.svg', name: 'El Grim Reapero', value: 117000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'me', src: './img/me.png', name: '目いっぱい', value: 120000, rarity: 'Eternal' },
     { id: 'n_capitanomortarino', src: './img/noimage.svg', name: 'Capitano Mortarino', value: 123000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_wreckzilla', src: './img/noimage.svg', name: 'Wreckzilla', value: 125000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_wreckzilla', src: './img/n_wreckzilla.png', name: 'Wreckzilla', value: 125000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'duocavallo', src: './img/noimage.svg', name: 'Duocavallo', value: 127000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'kusariuma', src: './img/kusariuma.png', name: 'クサリうま', value: 130000, rarity: 'Eternal' },
-    { id: 'n_guroguro', src: './img/noimage.svg', name: 'Guro Guro', value: 135000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_guroguro', src: './img/n_guroguro.png', name: 'Guro Guro', value: 135000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_gladiagattoerattino', src: './img/noimage.svg', name: 'Gladiagatto e Rattino', value: 137000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'lasuper', src: './img/lasuper.JPG', name: 'ラスペリオー（合成限定）', value: 140000, rarity: 'Eternal' },
     { id: 'n_harpanzee', src: './img/noimage.svg', name: 'Harpanzee', value: 143000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_magicomoonman', src: './img/noimage.svg', name: 'Magico Moonman', value: 145000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_magicomoonman', src: './img/n_magicomoonman.png', name: 'Magico Moonman', value: 145000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_catrinamatadora', src: './img/noimage.svg', name: 'Catrina Matadora', value: 147000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_vulkarion', src: './img/noimage.svg', name: 'Vulkarion', value: 150000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_vulkarion', src: './img/n_vulkarion.png', name: 'Vulkarion', value: 150000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_laskullcombinacion', src: './img/noimage.svg', name: 'La Skull Combinacion', value: 153000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_scorpidusaspiderusa', src: './img/noimage.svg', name: 'Scorpidusa Spiderusa', value: 155000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_scorpidusaspiderusa', src: './img/n_scorpidusaspiderusa.png', name: 'Scorpidusa Spiderusa', value: 155000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_antonistrongoni', src: './img/noimage.svg', name: 'Antoni Strongoni', value: 157000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_bullzilla', src: './img/noimage.svg', name: 'Bullzilla', value: 160000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_bullzilla', src: './img/n_bullzilla.png', name: 'Bullzilla', value: 160000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_frizzooka', src: './img/noimage.svg', name: 'Frizzooka', value: 163000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_jetzilla', src: './img/noimage.svg', name: 'Jetzilla', value: 165000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_mechatraladone', src: './img/noimage.svg', name: 'Mecha Traladone', value: 170000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_carouselino', src: './img/noimage.svg', name: 'Carouselino', value: 175000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_mechatraladone', src: './img/n_mechatraladone.png', name: 'Mecha Traladone', value: 170000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_carouselino', src: './img/n_carouselino.png', name: 'Carouselino', value: 175000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_jackosaurus', src: './img/noimage.svg', name: 'Jackosaurus', value: 177000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'losgigalitraktos', src: './img/noimage.svg', name: 'Los Gigalitraktos', value: 180000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'losgigalitraktos', src: './img/losgigalitraktos.png', name: 'Los Gigalitraktos', value: 180000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_gorillatron', src: './img/noimage.svg', name: 'Gorillatron', value: 183000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_iceberrymammoth', src: './img/noimage.svg', name: 'Iceberry Mammoth', value: 185000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_iceberrymammoth', src: './img/n_iceberrymammoth.png', name: 'Iceberry Mammoth', value: 185000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_spectrella', src: './img/noimage.svg', name: 'Spectrella', value: 187000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_marionarch', src: './img/noimage.svg', name: 'Marionarch', value: 190000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_iljackoleros', src: './img/noimage.svg', name: 'Il Jackoleros', value: 195000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
