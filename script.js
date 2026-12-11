@@ -574,7 +574,7 @@ function updateMonsterProbability() {
   if (!container) return;
   container.innerHTML = '';
   const sumValue = selectedImages.reduce((acc, img) => acc + Number(img?.value || 0), 0);
-  if (sumValue <= 251) return;
+  if (sumValue <= 1500) return;
   const rule = monsterProbabilityRules.find(r => sumValue <= r.threshold);
   if (!rule) return;
 
@@ -623,6 +623,26 @@ function updateMonsterProbability() {
       if (seen.has(key)) return false;
       seen.add(key);
       return true;
+    });
+  }
+
+  // Apply boost / addition rules (e.g. La Superior Combinacion 2%)
+  if (typeof monsterBoostRules !== 'undefined') {
+    const selIds = selectedImages.filter(img => img).map(img => img.id);
+    const valueOf = id => Number((images.find(x => x.id === id) || {}).value || 0);
+    monsterBoostRules.forEach(br => {
+      const n = selIds.filter(id => br.selectedIds.includes(id)).length;
+      if (n < br.minCount) return;
+      const cur = monsters.find(m => m.id === br.id);
+      const diff = br.percent - (cur ? cur.percent : 0);
+      if (diff <= 0) return;
+      const donors = monsters.filter(m => m.id !== br.id && m.percent > diff)
+        .sort((x, y) => valueOf(x.id) - valueOf(y.id));
+      if (!donors.length) return;
+      const donor = donors[0];
+      donor.percent = Math.round((donor.percent - diff) * 100) / 100;
+      if (cur) cur.percent = br.percent;
+      else monsters.push({ id: br.id, percent: br.percent });
     });
   }
 
