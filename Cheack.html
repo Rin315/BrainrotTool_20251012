@@ -3,6 +3,13 @@
 
 <head>
     <meta charset="UTF-8">
+    <!-- ===== 図鑑ページ 公開停止中（ここから） =====
+         復帰するときは、ここから「ここまで」の行を消し、
+         下の方の zukanApp.js の行のコメントも外してください。 -->
+    <meta name="robots" content="noindex">
+    <meta http-equiv="refresh" content="0; url=/">
+    <script>location.replace('/');</script>
+    <!-- ===== 図鑑ページ 公開停止中（ここまで） ===== -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Brainrot図鑑進捗確認ツール</title>
     <script src="https://cdn.tailwindcss.com"></script>
@@ -1111,7 +1118,9 @@
     <script src="data.js"></script>
     <script>window.images = images;</script>
     <!-- Main App Logic -->
+    <!-- 公開停止中のためFirebaseにつながないよう無効化。復帰時はこの行のコメントを外す
     <script type="module" src="./assets/js/zukanApp.js"></script>
+    -->
 
     <!-- スマホ用広告 -->
     <div class="md:hidden">
