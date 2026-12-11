@@ -338,3 +338,64 @@ const images = [
     { id: 'toire', src: './img/SkibidiToilet.png', name: 'スケビティートイレ', value: 350000, rarity: 'Eternal' },
     */
 ];
+
+// 画像がまだないモンスター（noimage.svg）は、モンスター名入りのプレースホルダー画像に差し替える。
+// 画像を用意したら src を実際の画像に書き換えるだけで、ここは自動で対象外になる。
+(function () {
+    const PLACEHOLDER = './img/noimage.svg';
+
+    function escapeXml(s) {
+        return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]));
+    }
+
+    // 名前を行に分ける（英語は単語ごと、日本語は文字数で区切る）
+    function wrapName(name, maxChars) {
+        const words = String(name).trim().split(/\s+/);
+        const lines = [];
+        let cur = '';
+        for (const w of words) {
+            if (w.length > maxChars) {
+                if (cur) { lines.push(cur); cur = ''; }
+                for (let i = 0; i < w.length; i += maxChars) lines.push(w.slice(i, i + maxChars));
+                continue;
+            }
+            if (!cur) cur = w;
+            else if ((cur + ' ' + w).length <= maxChars) cur += ' ' + w;
+            else { lines.push(cur); cur = w; }
+        }
+        if (cur) lines.push(cur);
+        return lines;
+    }
+
+    function makeNameSvg(name) {
+        const isAscii = /^[\x00-\x7F]*$/.test(name);
+        const charWidth = isAscii ? 0.66 : 1.05; // 太字1文字の幅（フォントサイズ比）
+        // 小さいカードでも読めるよう、文字がいちばん大きくなる折り返し方を選ぶ（英語の単語は途中で切らない）
+        const longestWord = isAscii ? Math.max(...String(name).trim().split(/\s+/).map(w => w.length)) : 1;
+        let best = null;
+        for (let maxChars = Math.min(isAscii ? Math.max(5, longestWord) : 3, 16); maxChars <= (isAscii ? 16 : 10); maxChars++) {
+            const lines = wrapName(name, maxChars);
+            if (lines.length > 4) continue;
+            const longest = Math.max(...lines.map(l => l.length));
+            const size = Math.min(48, 184 / (longest * charWidth), 150 / (lines.length * 1.15));
+            if (!best || size > best.size) best = { lines, size };
+        }
+        const lines = best.lines;
+        const fontSize = Math.floor(best.size);
+        const lineHeight = fontSize * 1.15;
+        const top = 88 - ((lines.length - 1) * lineHeight) / 2;
+        const textEls = lines.map((l, i) =>
+            `<text x="100" y="${(top + i * lineHeight).toFixed(1)}" font-family="sans-serif" font-size="${fontSize}" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#374151">${escapeXml(l)}</text>`
+        ).join('');
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">`
+            + `<rect width="200" height="200" rx="16" fill="#e5e7eb"/>`
+            + textEls
+            + `<text x="100" y="182" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#9ca3af">画像準備中</text>`
+            + `</svg>`;
+        return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    }
+
+    for (const m of images) {
+        if (m.src === PLACEHOLDER) m.src = makeNameSvg(m.name);
+    }
+})();
