@@ -252,7 +252,7 @@ const images = [
     { id: 'cake', src: './img/cake.png', name: 'ケーキ', value: 50000, rarity: 'Secret' },
 
     //　Eternal
-    { id: 'n_jackodusa', src: './img/noimage.svg', name: 'Jackodusa', value: 51000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_jackodusa', src: './img/n_jackodusa.png', name: 'Jackodusa', value: 51000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'eggie', src: './img/eggie.png', name: 'エッグ家（イースターロット）', value: 52000, rarity: 'Eternal-' },
     { id: 'soccerstadium', src: './img/soccerstadium.JPG', name: 'スタジアム(BallRot限定)', value: 52000, rarity: 'Eternal-' },
     { id: 'kujaku', src: './img/kujaku.png', name: 'クジャク', value: 53000, rarity: 'Eternal' },
@@ -311,7 +311,7 @@ const images = [
     { id: 'lasuper', src: './img/lasuper.JPG', name: 'ラスペリオー（合成限定）', value: 140000, rarity: 'Eternal' },
     { id: 'n_harpanzee', src: './img/n_harpanzee.png', name: 'Harpanzee', value: 143000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_magicomoonman', src: './img/n_magicomoonman.png', name: 'Magico Moonman', value: 145000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_catrinamatadora', src: './img/noimage.svg', name: 'Catrina Matadora', value: 147000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_catrinamatadora', src: './img/n_catrinamatadora.png', name: 'Catrina Matadora', value: 147000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_vulkarion', src: './img/n_vulkarion.png', name: 'Vulkarion', value: 150000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_laskullcombinacion', src: './img/noimage.svg', name: 'La Skull Combinacion', value: 153000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_scorpidusaspiderusa', src: './img/n_scorpidusaspiderusa.png', name: 'Scorpidusa Spiderusa', value: 155000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
