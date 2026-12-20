@@ -313,7 +313,7 @@ const images = [
     { id: 'n_magicomoonman', src: './img/n_magicomoonman.png', name: 'Magico Moonman', value: 145000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_catrinamatadora', src: './img/n_catrinamatadora.png', name: 'Catrina Matadora', value: 147000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_vulkarion', src: './img/n_vulkarion.png', name: 'Vulkarion', value: 150000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_laskullcombinacion', src: './img/noimage.svg', name: 'La Skull Combinacion', value: 153000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_laskullcombinacion', src: './img/n_laskullcombinacion.png', name: 'La Skull Combinacion', value: 153000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_scorpidusaspiderusa', src: './img/n_scorpidusaspiderusa.png', name: 'Scorpidusa Spiderusa', value: 155000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_antonistrongoni', src: './img/n_antonistrongoni.png', name: 'Antoni Strongoni', value: 157000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_bullzilla', src: './img/n_bullzilla.png', name: 'Bullzilla', value: 160000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
