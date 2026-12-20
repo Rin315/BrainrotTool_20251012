@@ -317,7 +317,7 @@ const images = [
     { id: 'n_scorpidusaspiderusa', src: './img/n_scorpidusaspiderusa.png', name: 'Scorpidusa Spiderusa', value: 155000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_antonistrongoni', src: './img/noimage.svg', name: 'Antoni Strongoni', value: 157000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_bullzilla', src: './img/n_bullzilla.png', name: 'Bullzilla', value: 160000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_frizzooka', src: './img/noimage.svg', name: 'Frizzooka', value: 163000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_frizzooka', src: './img/n_frizzooka.png', name: 'Frizzooka', value: 163000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_jetzilla', src: './img/noimage.svg', name: 'Jetzilla', value: 165000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_mechatraladone', src: './img/n_mechatraladone.png', name: 'Mecha Traladone', value: 170000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_carouselino', src: './img/n_carouselino.png', name: 'Carouselino', value: 175000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
