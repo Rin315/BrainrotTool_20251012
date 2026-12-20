@@ -264,9 +264,9 @@ const images = [
     { id: 'n_necromano', src: './img/noimage.svg', name: 'Necromano', value: 59000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'lacrazy', src: './img/lacrazy.png', name: 'ラクレイジー', value: 60000, rarity: 'Eternal' },
     { id: 'n_dindonigongoni', src: './img/n_dindonigongoni.png', name: 'Din Doni Gongoni', value: 60000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_kitsunaura', src: './img/noimage.svg', name: 'Kitsunaura', value: 61000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_kitsunaura', src: './img/n_kitsunaura.png', name: 'Kitsunaura', value: 61000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_mundialocampiono', src: './img/noimage.svg', name: 'Mundialo Campiono', value: 62000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_pavoloco', src: './img/noimage.svg', name: 'Pavoloco', value: 62000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_pavoloco', src: './img/n_pavoloco.png', name: 'Pavoloco', value: 62000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_elcrunchador', src: './img/n_elcrunchador.png', name: 'El Crunchador', value: 63000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'croissa', src: './img/croissa.png', name: 'クロワッサン', value: 65000, rarity: 'Eternal' },
     { id: 'gigalitraktos', src: './img/gigalitraktos.png', name: 'Gigalitraktos Spidorobos', value: 66000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
@@ -284,7 +284,7 @@ const images = [
     { id: 'santani', src: './img/santani.png', name: 'サンタツリー(クリスマス合成限定)', value: 84000, rarity: 'Eternal-' },
     { id: 'pinkkuma', src: './img/pinkkuma.png', name: 'ピンククマ', value: 85000, rarity: 'Eternal' },
     { id: 'kanigacha', src: './img/kanigacha.png', name: 'かにガチャガチャ', value: 85000, rarity: 'Eternal' },
-    { id: 'n_gargorion', src: './img/noimage.svg', name: 'Gargorion', value: 86000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_gargorion', src: './img/n_gargorion.png', name: 'Gargorion', value: 86000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'syoberuka', src: './img/syoberuka.png', name: 'ショベルカー', value: 87000, rarity: 'Eternal' },
     { id: 'bazrait', src: './img/bazrait.png', name: 'フィッシー二ロボ', value: 90000, rarity: 'Eternal' },
     { id: 'tralaledon', src: './img/tralaledon.JPG', name: 'トララレドン（合成限定）', value: 91000, rarity: 'Eternal' },
