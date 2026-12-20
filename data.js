@@ -341,7 +341,7 @@ const images = [
     { id: 'n_bearinipolariniguardini', src: './img/noimage.svg', name: 'Bearini Polarini Guardini', value: 116000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_frostygriffone', src: './img/noimage.svg', name: 'Frosty Griffone', value: 148000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_snowminimechinini', src: './img/noimage.svg', name: 'Snowmini Mechinini', value: 167000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_sleighbearo', src: './img/noimage.svg', name: 'Sleighbearo', value: 173000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_sleighbearo', src: './img/n_sleighbearo.png', name: 'Sleighbearo', value: 173000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_hohoskelebone', src: './img/noimage.svg', name: 'Ho Ho Skelebone', value: 182000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'toire', src: './img/SkibidiToilet.png', name: 'スケビティートイレ', value: 350000, rarity: 'Eternal' },
     */
