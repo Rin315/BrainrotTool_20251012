@@ -327,7 +327,7 @@ const images = [
     { id: 'n_iceberrymammoth', src: './img/n_iceberrymammoth.png', name: 'Iceberry Mammoth', value: 185000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_spectrella', src: './img/n_spectrella.png', name: 'Spectrella', value: 187000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_marionarch', src: './img/n_marionarch.png', name: 'Marionarch', value: 190000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_iljackoleros', src: './img/noimage.svg', name: 'Il Jackoleros', value: 195000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_iljackoleros', src: './img/n_iljackoleros.png', name: 'Il Jackoleros', value: 195000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'taihou3', src: './img/taihou3.png', name: '大砲ケルベロス', value: 200000, rarity: 'Eternal' },
 
     /* 対応するキャラがシートで特定できなかったもの（非表示のまま）
