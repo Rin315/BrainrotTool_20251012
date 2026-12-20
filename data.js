@@ -259,6 +259,7 @@ const images = [
     { id: 'yule', src: './img/yule.png', name: 'ツリートナカイ(クリスマス合成限定)', value: 54000, rarity: 'Eternal-' },
     { id: 'tutasika', src: './img/tutasika.JPG', name: '鹿(ForestRot限定)', value: 55000, rarity: 'Eternal-' },
     { id: 'n_vulturinoskeletono', src: './img/n_vulturinoskeletono.png', name: 'Vulturino Skeletono', value: 55000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_jingledeer', src: './img/noimage.svg', name: 'Jingle Deer', value: 56000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'gorgon', src: './img/gorgon.png', name: 'ゴジラ(合成限定)', value: 57000, rarity: 'Eternal' },
     { id: 'n_necromano', src: './img/noimage.svg', name: 'Necromano', value: 59000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'lacrazy', src: './img/lacrazy.png', name: 'ラクレイジー', value: 60000, rarity: 'Eternal' },
@@ -333,8 +334,15 @@ const images = [
     { id: 'umaibou', src: './img/umaibou.png', name: 'うまい棒ヒーロー', value: 48000, rarity: 'Secret' },
     { id: 'honedragon', src: './img/honedragon.png', name: '骨ドラゴン', value: 56000, rarity: 'Secret' },
     { id: 'butasensya', src: './img/butasensya.png', name: '豚戦車', value: 71000, rarity: 'Eternal' },
+    { id: 'n_cookieemilky', src: './img/noimage.svg', name: 'Cookie e Milky', value: 74000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'kumo', src: './img/kumo.png', name: 'クモ', value: 75000, rarity: 'Eternal' },
+    { id: 'n_gingerex', src: './img/noimage.svg', name: 'Gingerex', value: 92000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'loskumo', src: './img/loskumo.png', name: 'ロスクモ（合成限定）', value: 110000, rarity: 'Eternal' },
+    { id: 'n_bearinipolariniguardini', src: './img/noimage.svg', name: 'Bearini Polarini Guardini', value: 116000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_frostygriffone', src: './img/noimage.svg', name: 'Frosty Griffone', value: 148000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_snowminimechinini', src: './img/noimage.svg', name: 'Snowmini Mechinini', value: 167000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_sleighbearo', src: './img/noimage.svg', name: 'Sleighbearo', value: 173000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_hohoskelebone', src: './img/noimage.svg', name: 'Ho Ho Skelebone', value: 182000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'toire', src: './img/SkibidiToilet.png', name: 'スケビティートイレ', value: 350000, rarity: 'Eternal' },
     */
 ];
