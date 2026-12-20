@@ -321,7 +321,7 @@ const images = [
     { id: 'n_jetzilla', src: './img/noimage.svg', name: 'Jetzilla', value: 165000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_mechatraladone', src: './img/n_mechatraladone.png', name: 'Mecha Traladone', value: 170000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_carouselino', src: './img/n_carouselino.png', name: 'Carouselino', value: 175000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
-    { id: 'n_jackosaurus', src: './img/noimage.svg', name: 'Jackosaurus', value: 177000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
+    { id: 'n_jackosaurus', src: './img/n_jackosaurus.png', name: 'Jackosaurus', value: 177000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'losgigalitraktos', src: './img/losgigalitraktos.png', name: 'Los Gigalitraktos', value: 180000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_gorillatron', src: './img/n_gorillatron.png', name: 'Gorillatron', value: 183000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
     { id: 'n_iceberrymammoth', src: './img/n_iceberrymammoth.png', name: 'Iceberry Mammoth', value: 185000, rarity: 'Eternal' }, // 2026/12 追加（画像・日本語名は仮）
